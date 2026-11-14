@@ -306,3 +306,8 @@ section { padding: clamp(64px, 9vw, 120px) 0; }
 .quote::before { content: ""; display: block; width: 60px; height: 3px; background: var(--red); margin: 0 auto 32px; }
 .quote blockquote { margin: 0; font-family: var(--serif); font-style: italic; font-size: clamp(1.5rem, 3vw, 2.2rem); line-height: 1.35; color: var(--navy); }
 .quote figcaption { margin-top: 24px; font-size: 0.78rem; font-weight: 600; letter-spacing: 0.16em; text-transform: uppercase; color: var(--muted); }
+
+/* ---------- LinkedIn link on person cards ---------- */
+.person .linkedin { display: inline-flex; align-items: center; justify-content: center; width: 32px; height: 32px; margin-top: 12px; color: var(--muted); border: 1px solid var(--rule); transition: color .2s, border-color .2s; }
+.person .linkedin:hover, .person .linkedin:focus-visible { color: #0a66c2; border-color: #0a66c2; }
+.person .linkedin[href=""] { display: none; }
