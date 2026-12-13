@@ -347,3 +347,8 @@ section { padding: clamp(64px, 9vw, 120px) 0; }
 .contact-email { font-family: var(--serif); font-size: clamp(1.2rem, 2.2vw, 1.5rem); color: var(--navy); margin: 0; word-break: break-all; }
 .sent-note { background: #eef5ee; border-left: 3px solid #2e7d32; padding: 14px 16px; font-size: 0.95rem; }
 .hp { position: absolute; left: -9999px; width: 1px; height: 1px; opacity: 0; }
+
+/* Contact: prefilled-email buttons */
+.contact-compose { display: grid; gap: 20px; }
+.field-label { font-size: 0.78rem; font-weight: 600; letter-spacing: 0.12em; text-transform: uppercase; color: var(--navy); margin: 8px 0 -8px; }
+.compose-buttons { display: flex; flex-wrap: wrap; gap: 12px; }
