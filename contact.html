@@ -1,0 +1,137 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Contact | The Mobius Emerging Markets Fund Foundation</title>
+  <meta name="description" content="Get in touch with The Mobius Emerging Markets Fund Foundation about giving, partnerships or our student program.">
+  <link rel="icon" type="image/svg+xml" href="assets/img/logo/monogram.svg">
+  <link rel="apple-touch-icon" href="assets/img/logo/monogram-transparent.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Source+Serif+4:ital,opsz,wght@0,8..60,400;0,8..60,500;1,8..60,400&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="assets/css/style.css">
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+
+<header class="site-header">
+  <div class="wrap">
+    <a class="brand" href="index.html" aria-label="The Mobius Emerging Markets Fund Foundation, home">
+      <img src="assets/img/logo/logo-horizontal.svg" alt="The Mobius Emerging Markets Fund Foundation">
+    </a>
+    <button class="nav-toggle" aria-label="Menu" aria-expanded="false" aria-controls="site-nav"><span></span><span></span><span></span></button>
+    <nav class="nav" id="site-nav">
+      <a href="index.html">About</a>
+      <a href="leadership.html">Leadership</a>
+      <!-- <a href="portfolio.html">Live Portfolio</a> -->
+      <a class="nav-donate" href="donate.html">Donate</a>
+      <a href="contact.html" aria-current="page">Contact</a>
+    </nav>
+  </div>
+</header>
+
+<main id="main">
+
+  <section class="page-head">
+    <div class="wrap">
+      <p class="eyebrow">Contact</p>
+      <h1>Get in touch.</h1>
+      <p class="lede">Questions about giving, partnering with us or our student program? Send us a note and a member of the team will reply by email.</p>
+    </div>
+  </section>
+
+  <section class="bg-white">
+    <div class="wrap contact-grid">
+
+      <!--
+        This form is sent by FormSubmit (formsubmit.co), which emails each message to contact@mobiusemfund.org.
+        The very first submission sends an activation email to that inbox: click the link in it once,
+        and every message after that is delivered normally.
+      -->
+      <form class="contact-form" action="https://formsubmit.co/contact@mobiusemfund.org" method="POST">
+        <input type="hidden" name="_subject" value="New message from mobiusemfund.org">
+        <input type="hidden" name="_template" value="table">
+        <input type="hidden" name="_captcha" value="false">
+        <input type="hidden" name="_next" value="https://mobiusemfund.org/contact.html?sent=1">
+        <input type="text" name="_honey" class="hp" tabindex="-1" autocomplete="off" aria-hidden="true">
+
+        <div class="sent-note" id="sent-note" hidden>Thank you. Your message has been sent and we&rsquo;ll be in touch soon.</div>
+
+        <div class="field-row">
+          <label class="field"><span>Name</span><input type="text" name="name" required autocomplete="name"></label>
+          <label class="field"><span>Email</span><input type="email" name="email" required autocomplete="email"></label>
+        </div>
+        <label class="field"><span>Topic</span>
+          <select name="topic" id="topic">
+            <option value="General question">General question</option>
+            <option value="Giving" data-key="giving">Giving and other ways to support</option>
+            <option value="Partnership" data-key="partnership">Partnerships and mentoring</option>
+            <option value="Student program" data-key="students">Joining the student program</option>
+          </select>
+        </label>
+        <label class="field"><span>Message</span><textarea name="message" rows="6" required></textarea></label>
+        <button class="btn btn-primary" type="submit">Send message <span class="arrow">&rarr;</span></button>
+      </form>
+
+      <aside class="contact-aside">
+        <p class="eyebrow">Email us directly</p>
+        <p class="contact-email">contact@mobiusemfund.org</p>
+        <div class="btn-row" style="margin-top:1rem">
+          <button class="btn" type="button" id="copy-email">Copy email</button>
+          <a class="btn" href="mailto:contact@mobiusemfund.org">Open mail app</a>
+        </div>
+        <p class="muted" style="margin-top:2rem;font-size:0.95rem">Interested in supporting our students? You can also <a href="donate.html">give online</a>.</p>
+      </aside>
+
+    </div>
+  </section>
+
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="top">
+      <a class="logo" href="index.html"><img src="assets/img/logo/logo-horizontal-reverse.svg" alt="The Mobius Emerging Markets Fund Foundation"></a>
+      <nav aria-label="Footer">
+        <a href="index.html">About</a>
+        <a href="leadership.html">Leadership</a>
+        <!-- <a href="portfolio.html">Live Portfolio</a> -->
+        <a href="donate.html">Donate</a>
+        <a href="contact.html">Contact</a>
+      </nav>
+    </div>
+    <div class="bottom">
+      <address class="org-info">
+        <strong>The Mobius Emerging Markets Fund Foundation, Inc.</strong><br>
+        A 501(c)(3) tax-exempt organization &middot; EIN (Charity ID): 42-4774734<br>
+        103 Floral Avenue, Bethpage, NY 11714<br>
+        <a href="mailto:contact@mobiusemfund.org">contact@mobiusemfund.org</a>
+      </address>
+      <p class="disclaimer">The Mobius Emerging Markets Fund Foundation, Inc. is an independent New York not-for-profit corporation. It is not affiliated with, sponsored by, or endorsed by Cornell University. Nothing on this website is investment advice or an offer to buy or sell any security.</p>
+      <p>&copy; <span id="year">2026</span> The Mobius Emerging Markets Fund Foundation, Inc.</p>
+    </div>
+  </div>
+</footer>
+
+<script src="assets/js/main.js"></script>
+<script>
+  (function () {
+    var params = new URLSearchParams(location.search);
+    if (params.get('sent')) document.getElementById('sent-note').hidden = false;
+    var topic = params.get('topic');
+    if (topic) {
+      var opt = document.querySelector('#topic option[data-key="' + topic + '"]');
+      if (opt) opt.selected = true;
+    }
+    var copy = document.getElementById('copy-email');
+    copy.addEventListener('click', function () {
+      navigator.clipboard.writeText('contact@mobiusemfund.org').then(function () {
+        copy.textContent = 'Copied';
+        setTimeout(function () { copy.textContent = 'Copy email'; }, 2000);
+      });
+    });
+  })();
+</script>
+</body>
+</html>

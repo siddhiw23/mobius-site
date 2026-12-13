@@ -275,8 +275,7 @@ section { padding: clamp(64px, 9vw, 120px) 0; }
   display: flex; align-items: center; justify-content: center;
 }
 .person .photo .initials { font-family: var(--serif); font-size: 3.2rem; color: #b9b5a8; letter-spacing: 0.04em; }
-.person .photo img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; filter: grayscale(1) contrast(1.03); transition: filter .3s; }
-.person:hover .photo img { filter: none; }
+.person .photo img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; }
 .person .photo::after { content: ""; position: absolute; left: 0; bottom: 0; width: 56px; height: 4px; background: var(--red); }
 .person h3 { margin-bottom: 0.15em; font-size: 1.3rem; }
 .person .role { font-size: 0.92rem; color: var(--muted); margin: 0; }
@@ -313,3 +312,38 @@ section { padding: clamp(64px, 9vw, 120px) 0; }
 .person .linkedin { display: inline-flex; align-items: center; justify-content: center; width: 32px; height: 32px; margin-top: 12px; color: var(--muted); border: 1px solid var(--rule); transition: color .2s, border-color .2s; }
 .person .linkedin:hover, .person .linkedin:focus-visible { color: #0a66c2; border-color: #0a66c2; }
 .person .linkedin[href=""] { display: none; }
+
+/* ---------- Donate ---------- */
+.nav a.nav-donate { background: var(--navy); color: var(--white); padding: 8px 16px; border-bottom: 0; }
+.nav a.nav-donate:hover { background: var(--red); color: var(--white); }
+.nav a.nav-donate[aria-current="page"] { background: var(--red); }
+@media (max-width: 760px) {
+  .nav a.nav-donate { background: none; color: var(--red); padding: 14px 0; border-bottom: 1px solid var(--rule); font-weight: 600; }
+}
+.btn-light { background: var(--white); border-color: var(--white); color: var(--navy); }
+.btn-light:hover { background: var(--red); border-color: var(--red); color: var(--white); }
+.contact-actions { display: flex; flex-direction: column; align-items: flex-start; gap: 18px; }
+
+/* Leadership card text: Foundation role (red caps) then affiliation */
+.person .role-tag { display: block; font-size: 0.72rem; font-weight: 600; letter-spacing: 0.14em; text-transform: uppercase; color: var(--red); margin: 0 0 6px; }
+.person .affil { font-size: 0.93rem; color: var(--muted); line-height: 1.5; margin: 6px 0 0; }
+
+/* ---------- Contact ---------- */
+.contact-grid { display: grid; grid-template-columns: 3fr 2fr; gap: clamp(32px, 6vw, 88px); align-items: start; }
+@media (max-width: 860px) { .contact-grid { grid-template-columns: 1fr; } }
+.contact-form { display: grid; gap: 20px; }
+.field-row { display: grid; grid-template-columns: 1fr 1fr; gap: 20px; }
+@media (max-width: 600px) { .field-row { grid-template-columns: 1fr; } }
+.field { display: grid; gap: 8px; }
+.field span { font-size: 0.78rem; font-weight: 600; letter-spacing: 0.12em; text-transform: uppercase; color: var(--navy); }
+.field input, .field select, .field textarea {
+  font: inherit; font-size: 1rem; color: var(--ink); background: var(--paper);
+  border: 1px solid var(--rule); border-radius: 0; padding: 12px 14px; width: 100%;
+}
+.field textarea { resize: vertical; min-height: 140px; }
+.field input:focus, .field select:focus, .field textarea:focus { outline: 2px solid var(--navy); outline-offset: -1px; background: var(--white); }
+.contact-form .btn { justify-self: start; cursor: pointer; font-family: inherit; }
+.contact-aside .btn { cursor: pointer; font-family: inherit; }
+.contact-email { font-family: var(--serif); font-size: clamp(1.2rem, 2.2vw, 1.5rem); color: var(--navy); margin: 0; word-break: break-all; }
+.sent-note { background: #eef5ee; border-left: 3px solid #2e7d32; padding: 14px 16px; font-size: 0.95rem; }
+.hp { position: absolute; left: -9999px; width: 1px; height: 1px; opacity: 0; }
